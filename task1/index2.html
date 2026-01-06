@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Ahmed Helmy | Front End Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #3C3C3C;
+            background: linear-gradient(-45deg, #fdfbf6, #f3e9e1, #e1e8f0, #f6f8fa);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .nav-link.active {
+            color: #3B82F6;
+            font-weight: 500;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50%;
+            height: 3px;
+            background-color: #3B82F6;
+            border-radius: 2px;
+        }
+
+        .animated-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .animated-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+<header id="header" class="bg-white/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 shadow-sm transition-all duration-300">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#home" class="text-xl font-bold text-gray-800">Mohamed Ahmed Helmy</a>
+        <nav class="hidden md:flex space-x-8">
+            <a href="#home" class="nav-link text-gray-600 hover:text-blue-500 transition-colors duration-300">Home</a>
+            <a href="#about" class="nav-link text-gray-600 hover:text-blue-500 transition-colors duration-300">About</a>
+            <a href="#usp" class="nav-link text-gray-600 hover:text-blue-500 transition-colors duration-300">Why Me?</a>
+            <a href="#skills" class="nav-link text-gray-600 hover:text-blue-500 transition-colors duration-300">Skills</a>
+            <a href="#experience" class="nav-link text-gray-600 hover:text-blue-500 transition-colors duration-300">Projects</a>
+            <a href="#contact" class="nav-link text-gray-600 hover:text-blue-500 transition-colors duration-300">Contact</a>
+        </nav>
+        <button id="mobile-menu-button" class="md:hidden text-gray-800 focus:outline-none">
+            <span class="w-6 h-0.5 bg-gray-800 block mb-1.5"></span>
+            <span class="w-6 h-0.5 bg-gray-800 block"></span>
+            <span class="w-4 h-0.5 bg-gray-800 block mt-1.5"></span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white">
+        <a href="#home" class="block py-2 px-6 text-sm text-gray-700 hover:bg-blue-50">Home</a>
+        <a href="#about" class="block py-2 px-6 text-sm text-gray-700 hover:bg-blue-50">About</a>
+        <a href="#usp" class="block py-2 px-6 text-sm text-gray-700 hover:bg-blue-50">Why Me?</a>
+        <a href="#skills" class="block py-2 px-6 text-sm text-gray-700 hover:bg-blue-50">Skills</a>
+        <a href="#experience" class="block py-2 px-6 text-sm text-gray-700 hover:bg-blue-50">Projects</a>
+        <a href="#contact" class="block py-2 px-6 text-sm text-gray-700 hover:bg-blue-50">Contact</a>
+    </div>
+</header>
+
+<main>
+<section id="home" class="min-h-screen flex flex-col items-center justify-center pt-20 animated-section">
+  <!-- Profile Image -->
+  <div class="mb-6">
+    <img src="/WhatsApp Image 2026-01-05 at 5.08.45 PM (1).jpeg" 
+         alt="Profile Picture" 
+         class="w-48 h-48 md:w-56 md:h-56 rounded-full object-cover border-4 border-blue-700 shadow-lg">
+  </div>
+
+  <!-- Name and Title -->
+  <h1 class="text-4xl md:text-6xl font-bold text-gray-800 leading-tight text-center">Mohamed Ahmed Helmy</h1>
+  <p class="mt-4 text-lg md:text-xl text-blue-700 font-medium text-center">Front End Developer</p>
+  <p class="mt-6 max-w-3xl mx-auto text-gray-600 text-center">
+    I build responsive, high-performance websites with modern technologies, combining elegant design and seamless functionality.
+  </p>
+  <a href="#experience" class="mt-8 inline-block bg-blue-700 text-white font-bold py-3 px-8 rounded-lg hover:bg-blue-800 transition-transform duration-300 hover:scale-105">
+    View My Work
+  </a>
+</section>
+
+
+<section id="about" class="py-20 animated-section">
+    <div class="container mx-auto px-6">
+        <h2 class="section-title text-3xl font-bold text-center mb-12">About Me</h2>
+        <div class="max-w-4xl mx-auto bg-white/70 backdrop-blur-sm p-8 rounded-xl shadow-md">
+            <p class="text-lg font-semibold text-gray-800 mb-4">Hello! I'm Mohamed Ahmed Helmy,</p>
+            <p class="text-gray-600 leading-relaxed mb-4">
+               A passionate Front End Developer creating engaging websites. I focus on building sites with robust functionality.
+            </p>
+            <p class="text-gray-600 leading-relaxed">
+                Experienced in HTML , CSS , JavaScript , Sass , Tailwind CSS , Bootstrap , React , and responsive design principles. I love learning new technologies and improving web app performance.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="usp" class="py-20 animated-section">
+  <div class="container mx-auto px-6">
+    <h2 class="section-title text-3xl font-bold text-center mb-16">My Unique Value</h2>
+    <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+      <div class="text-center p-6 bg-white/70 backdrop-blur-sm rounded-lg shadow-md transition-transform duration-300 hover:-translate-y-2">
+        <div class="text-4xl mb-4">💻</div>
+        <h3 class="text-xl font-bold text-gray-800 mb-2">Frontend Development</h3>
+        <p class="text-gray-600">I build responsive, high-performance web applications using HTML, CSS, JavaScript, and modern frameworks like React.</p>
+      </div>
+      <div class="text-center p-6 bg-white/70 backdrop-blur-sm rounded-lg shadow-md transition-transform duration-300 hover:-translate-y-2">
+        <div class="text-4xl mb-4">⚡</div>
+        <h3 class="text-xl font-bold text-gray-800 mb-2">Fast & Efficient Coding</h3>
+        <p class="text-gray-600">Writing clean, reusable, and maintainable code for scalable frontend projects.</p>
+      </div>
+      <div class="text-center p-6 bg-white/70 backdrop-blur-sm rounded-lg shadow-md transition-transform duration-300 hover:-translate-y-2">
+        <div class="text-4xl mb-4">🛠️</div>
+        <h3 class="text-xl font-bold text-gray-800 mb-2">Modern Tools & Frameworks</h3>
+        <p class="text-gray-600">Skilled in React, TypeScript, Bootstrap, Tailwind CSS, and Sass for building robust web apps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="py-20 animated-section">
+  <div class="container mx-auto px-6">
+    <h2 class="section-title text-3xl font-bold text-center mb-12">Skills & Tools</h2>
+    <div class="max-w-4xl mx-auto">
+      <div class="bg-white/70 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden md:flex transform hover:scale-105 transition-transform duration-300">
+ <div class="md:w-1/2">
+  <img class="h-64 w-full object-cover"
+       src="https://placehold.co/600x400/1E40AF/FFFFFF?text=Frontend+Development"
+       alt="Frontend Skills"
+       onerror="this.onerror=null;this.src='https://placehold.co/600x400/CCCCCC/FFFFFF?text=Image+Not+Found';">
+</div>
+
+
+        <div class="p-8 md:w-1/2 flex flex-col justify-center">
+          <h3 class="text-2xl font-bold text-gray-800 mb-2">Frontend Development Skills</h3>
+          <p class="text-gray-600 mb-4">
+            Building responsive, high-performance web applications using modern frontend technologies and frameworks.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">HTML</span>
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">CSS</span>
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">JavaScript</span>
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">React</span>
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">TypeScript</span>
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Bootstrap</span>
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Tailwind CSS</span>
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Sass</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="py-20 animated-section">
+  <div class="container mx-auto px-6">
+    <h2 class="section-title text-3xl font-bold text-center mb-12">Projects</h2>
+
+    <div class="max-w-3xl mx-auto">
+      <div class="bg-white/70 backdrop-blur-sm p-8 rounded-xl shadow-md border-l-4 border-blue-500">
+        <div class="flex justify-between items-start mb-2">
+          <div>
+            <h3 class="text-xl font-bold text-gray-800">Yummy Slices</h3>
+            <p class="text-md text-blue-600 font-medium">A responsive food website built with PHP for dynamic content handling.</p>
+          </div>
+        </div>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 mt-4">
+          <li>Implemented dynamic menu and ordering system using PHP and MySQL.</li>
+          <li>Built responsive layout using HTML, CSS, and Bootstrap.</li>
+          <li>Integrated JavaScript for interactive user features.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-3xl mx-auto mt-10">
+      <div class="bg-white/70 backdrop-blur-sm p-8 rounded-xl shadow-md border-l-4 border-blue-500">
+        <div class="flex justify-between items-start mb-2">
+          <div>
+            <h3 class="text-xl font-bold text-gray-800">SmartHire AI</h3>
+            <p class="text-md text-blue-600 font-medium">A frontend dashboard for AI-powered CV analysis built with Node.js backend and React + TypeScript frontend.</p>
+          </div>
+        </div>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 mt-4">
+          <li>Displays CV scores and provides suggestions for improvement in real-time.</li>
+          <li>Built dynamic UI components using React and TypeScript.</li>
+          <li>Connected to Node.js APIs for AI CV analysis and backend processing.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-3xl mx-auto mt-10">
+      <div class="bg-white/70 backdrop-blur-sm p-8 rounded-xl shadow-md border-l-4 border-blue-500">
+        <div class="flex justify-between items-start mb-2">
+          <div>
+            <h3 class="text-xl font-bold text-gray-800">Portfolio Dashboard</h3>
+            <p class="text-md text-blue-600 font-medium">A responsive dashboard showcasing frontend projects and skills.</p>
+          </div>
+        </div>
+        <ul class="list-disc list-inside text-gray-600 space-y-2 mt-4">
+          <li>Interactive project cards with dynamic content using React and Tailwind CSS.</li>
+          <li>Responsive layout for both desktop and mobile devices.</li>
+          <li>Utilized TypeScript for type-safe frontend code and maintainability.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="py-20 animated-section">
+    <div class="container mx-auto px-6 text-center">
+        <h2 class="section-title text-3xl font-bold mb-4">Contact Me</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto mb-8">
+            I'm open to collaborations and new projects. Let's build amazing Websites together!
+        </p>
+        <div class="flex justify-center items-center space-x-6 text-gray-700">
+            <a href="" class="hover:text-blue-500 transition-colors text-lg flex items-center gap-2">
+                <span class="text-2xl">✉️</span>
+                <span class="hidden sm:inline">mohammedahmedhelmy5@gmail.com</span>
+            </a>
+            <a href="" target="_blank" rel="noopener noreferrer"
+               class="hover:text-blue-500 transition-colors text-lg flex items-center gap-2">
+                <span class="text-2xl">🔗</span>
+                <span class="hidden sm:inline">LinkedIn</span>
+            </a>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="bg-white/70 backdrop-blur-sm py-6">
+    <div class="container mx-auto px-6 text-center text-gray-500 text-sm">
+        &copy; 2025 Mohamed Ahmed Helmy . All Rights Reserved.
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuButton.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+
+    const navLinks = document.querySelectorAll('nav a, #mobile-menu a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const targetId = e.currentTarget.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                if (!mobileMenu.classList.contains('hidden')) { mobileMenu.classList.add('hidden'); }
+            }
+        });
+    });
+
+    const headerNavLinks = document.querySelectorAll('header nav a');
+    const animatedSections = document.querySelectorAll('.animated-section');
+    const observerOptions = { root: null, rootMargin: '0px', threshold: 0.2 };
+    const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                const link = document.querySelector(`header nav a[href="#${entry.target.id}"]`);
+                headerNavLinks.forEach(l => l.classList.remove('active'));
+                if (link) { link.classList.add('active'); }
+            }
+        });
+    }, observerOptions);
+    animatedSections.forEach(section => { sectionObserver.observe(section); });
+    const homeSection = document.querySelector('#home.animated-section');
+    if (homeSection) homeSection.classList.add('is-visible');
+
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+        header.classList.toggle('py-2', window.scrollY > 100);
+        header.classList.toggle('py-4', window.scrollY <= 100);
+    });
+});
+</script>
+</body>
+</html>
